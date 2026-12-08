@@ -1,0 +1,19 @@
+# Teachers shown on the About page under "Who Teaches".
+# To add a teacher, copy one block (from "- name:" down) and edit it.
+- name: Rav Elisha Ancselovits
+  location: Maalei Gilboa
+  bio: >-
+    Rav Elisha has been teaching Torah for decades at a number of Orthodox
+    and secular institutions. He is also a postdoctoral fellow at Emory
+    University, working in the field of the history of Jewish law.
+    Rav Elisha's articulation of how to learn halakhah, "hakshava"
+    (nicknamed "the method" by his students), has long been an underground
+    legend in Torah learning circles.
+
+- name: Rav Daniel Isaac
+  location: Cleveland
+  bio: One of our talmidim vatikim, who gives some of the shiurim.
+
+- name: Rav Yonah Lavery-Yisraeli
+  location: Queens
+  bio: One of our talmidim vatikim, who gives some of the shiurim.

@@ -1,0 +1,15 @@
+# Site settings. Change these to update the title, tagline and contact email everywhere on the site.
+title: Yeshivat HaHakshava
+tagline: Listening to texts, not imposing meaning on them
+description: >-
+  Yeshivat HaHakshava is a network of learners, in person and online,
+  dedicated to hearing what the sages actually said.
+email: hukkimhakhamim@gmail.com
+
+# Leave these as they are.
+markdown: kramdown
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock

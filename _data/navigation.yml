@@ -1,0 +1,10 @@
+# The menu at the top of every page, in order.
+# To add a page: create a new .md file, then add a line here with its title and link.
+- title: About
+  url: /
+- title: Mission
+  url: /mission/
+- title: Learning Opportunities
+  url: /learning/
+- title: Contact
+  url: /contact/
